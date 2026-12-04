@@ -1,7 +1,7 @@
 cask "zoxide-bin" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.10.0"
+  version "0.11.0"
   sha256 :no_check
 
   url "https://github.com/ajeetdsouza/zoxide/releases/download/v#{version}/zoxide-#{version}-#{arch}-apple-darwin.tar.gz"
